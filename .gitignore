@@ -1,0 +1,7 @@
+dataset/*
+dataset.zip
+model_output/*
+output/*
+trained_model/*
+train_listfile.txt
+test_ocr.sh
